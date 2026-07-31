@@ -4,5 +4,6 @@ using namespace std;
 int main() {
 Welcome w;
 w.showTitle();
+w.chooseMode();
   return 0;
 }

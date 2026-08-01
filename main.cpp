@@ -63,7 +63,14 @@ bool gameOver = false;
             // Try updating the cell; if successful, switch turns using a simple if-else
             if (gameBoard.CanUpdateCell(choice, currentPlayer)) {
                 turns++;
-                currentPlayer = 'O';
+                if(currentPlayer=='X') {
+                  currentPlayer = 'O';
+                }
+                else {
+                  currentPlayer='X';
+                }
+                delay(2000);
+                
             } else {
                 cout << "⚠️ That block is already occupied! Choose an empty number.\n\n";
                 delay(2000);
@@ -75,7 +82,6 @@ bool gameOver = false;
             break;
         }
     }
-
     gameBoard.displayBoard();
     cout << "============================================================\n";
     char finalWinner = gameBoard.checkWinner();
@@ -91,6 +97,7 @@ bool gameOver = false;
     } else {
         cout << " 🤝 It's a Draw! Good game both of you!\n";
     }
+    cout<<"\nNo. of turns taken --> "<<turns<<endl;
     cout << "============================================================\n";
     cout << "🎮 Game Over!\n";
   return 0;

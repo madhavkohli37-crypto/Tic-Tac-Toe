@@ -46,7 +46,7 @@ public:
                 cout << "\n[!] Invalid selection. Please try again.\n\n";
                 // Clears the error flag and discards bad input so the loop doesn't break
                 cin.clear();
-                cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                cin.ignore(numeric_limits<streamsize>::max(), '\n');// numeric_limits<streamsize>::max() //this is the maximum number of characters input buffer can hold
             }
         }
     }
@@ -69,7 +69,7 @@ public:
                 return 'X';
             } 
             else if (choice == 2) {
-                cout << "\n>>> Player 1 is 'O'. Player 2 / AI is 'X'. <<<\n\n";
+                cout << "\n>>> Player 2 is 'O'. Player 1 / AI is 'X'. <<<\n\n";
                 return 'O';
             } 
             else {
